@@ -1,0 +1,1 @@
+If you need additional support, please contact us through our [Discord server](https://www.dutch-players.nl/go/discord/).
